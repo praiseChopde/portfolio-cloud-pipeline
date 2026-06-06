@@ -1,0 +1,1 @@
+Server=tcp:portfolio-server-unb.database.windows.net,1433;Initial Catalog=PortfolioDB;Persist Security Info=False;User ID=portfolio;Password={your_password};MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
