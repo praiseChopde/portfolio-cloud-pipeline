@@ -17,6 +17,22 @@ async function getVisitorCount() {
     }
 }
 
+// Fetch metrics from Azure Function API
+async function updateVisitorMetrics() {
+    try {
+        const response = await fetch('YOUR_AZURE_FUNCTION_URL_HERE');
+        const data = await response.json();
+        
+        // Updates the new badge with real-time database count
+        document.getElementById('visitor-count').innerText = data.count || data;
+    } catch (error) {
+        console.error('Error fetching cloud metrics:', error);
+        document.getElementById('visitor-count').innerText = 'Online';
+    }
+}
+
+window.addEventListener('DOMContentLoaded', updateVisitorMetrics);
+
 // Fun visual effect: Smoothly ticks up to your database number
 function animateCounter(targetValue) {
     const counterElement = document.getElementById('counter');
