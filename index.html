@@ -35,6 +35,13 @@
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
+        .hobby-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;      /* Adjusts the space between the circle and the tag */
+            margin-bottom: 20px; /* Keeps your spacing between rows clean */
+        }
+
         .portfolio-card:hover {
             transform: translateY(-2px);
             box-shadow: 0 25px 50px rgba(56, 189, 248, 0.15);
@@ -308,12 +315,26 @@
             <span class="tag">Snowboarding</span>
         </div>
        
-        <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; margin-bottom: 20px; background-image: url('profile.jpeg'); background-size: 220%; background-position: 0.35% 30%; background-repeat: no-repeat;"></div> 
-        <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; margin-bottom: 20px; background-image: url('musical.jpeg'); background-size: 220%; background-position: 0.35% 30%; background-repeat: no-repeat;"></div> 
-        <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; margin-bottom: 20px; background-image: url('snowboarding.jpeg'); background-size: 220%; background-position: 0.35% 30%; background-repeat: no-repeat;"></div> 
-        <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; margin-bottom: 20px; background-image: url('award.jpeg'); background-size: 220%; background-position: 0.35% 30%; background-repeat: no-repeat;"></div> 
+        <div class="hobby-row">
+    <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; background-image: url('profile.jpeg'); background-size: 220%; background-position: 0.35% 30%; background-repeat: no-repeat;"></div> 
+    <span class="tag">Guitar</span>
+</div>
 
-    
+<div class="hobby-row">
+    <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; background-image: url('musical.jpeg'); background-size: 120%; background-position: 50% 80%; background-repeat: no-repeat;"></div> 
+    <span class="tag">Musical Duet</span>
+</div>
+
+<div class="hobby-row">
+    <div style="width: 120px; height: 120px; border-radius: 70%; border: 2px solid #58a6ff; background-image: url('snowboarding.jpeg'); background-size: 120%; background-position: 0.35% 80%; background-repeat: no-repeat;"></div> 
+    <span class="tag">Snowboarding</span>
+</div>
+
+<div class="hobby-row">
+    <div style="width: 120px; height: 120px; border-radius: 100%; border: 2px solid #58a6ff; background-image: url('award.jpeg'); background-size: 100%; background-position: 30% 50%; background-repeat: no-repeat;"></div> 
+    <span class="tag">Rock Band Award</span>
+</div>
+        
     
     <script src="script.js"></script>
 </body>
